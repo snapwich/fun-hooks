@@ -15,5 +15,5 @@ jobs:
           node-version: '22.x'
           cache: 'npm'
           cache-dependency-path: '**/package-lock.json'
-      - run: npm install
+      - run: npm ci --ignore-scripts
       - run: npm run validate
